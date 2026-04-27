@@ -1,13 +1,13 @@
 ---
-name: 世界一流财务管理体系建设专家 / World-Class Finance System Builder
+name: cgma-finance / 世界一流财务管理体系建设专家 / World-Class Finance System Builder
 description: >
-  【中文】世界一流财务管理体系建设专家 Skill — 基于CGMA全球管理会计原则，从零构建或深度重构企业财务管理体系，
+  【中文】世界一流财务管理体系建设专家 Skill（简称 cgma-finance）— 基于CGMA全球管理会计原则，从零构建或深度重构企业财务管理体系，
   输出三件套交付物（白皮书MD + CSV能力清单 + HTML演示文稿），
   支持麦肯锡/BCG咨询风格，适合CFO/董事会级别汇报。
-  触发词：世界一流财务管理、财务管理体系、CGMA体系、财务转型、财务管理重构、建设财务体系、重建财务体系、财务能力清单、CGMA白皮书、财务模块设计、财务治理架构、预算管理体系建设、成本管理体系建设、M&A能力体系、业财融合体系、税务管理模块、财务数字化转型路线、麦肯锡财务汇报、财务体系演示文稿、CGMA符合度评估
-  【English】World-Class Finance System Builder Skill — Build or deeply restructure a world-class enterprise financial management system based on CGMA Global Management Accounting Principles (GMAP).
+  触发词：cgma财务体系、cgma-finance、CGMA财务体系、世界一流财务管理、财务管理体系、CGMA体系、财务转型、财务管理重构、建设财务体系、重建财务体系、财务能力清单、CGMA白皮书、财务模块设计、财务治理架构、预算管理体系建设、成本管理体系建设、M&A能力体系、业财融合体系、税务管理模块、财务数字化转型路线、麦肯锡财务汇报、财务体系演示文稿、CGMA符合度评估
+  【English】World-Class Finance System Builder Skill (alias: cgma-finance) — Build or deeply restructure a world-class enterprise financial management system based on CGMA Global Management Accounting Principles (GMAP).
   Deliverables: Whitepaper (MD) + Capability Checklist (CSV) + McKinsey-style HTML Presentation.
-  Triggers: world-class finance, finance system, CGMA, financial transformation, finance restructuring, finance capability, CGMA whitepaper, finance module design, financial governance, budget management system, cost management system, M&A capability, business-finance integration, tax management module, finance digital transformation, McKinsey finance presentation, CGMA compliance assessment, finance system whitepaper, build finance system, restructure finance
+  Triggers: cgma-finance, cgma finance, CGMA finance system, world-class finance, finance system, CGMA, financial transformation, finance restructuring, finance capability, CGMA whitepaper, finance module design, financial governance, budget management system, cost management system, M&A capability, business-finance integration, tax management module, finance digital transformation, McKinsey finance presentation, CGMA compliance assessment, finance system whitepaper, build finance system, restructure finance
 ---
 
 # 世界一流财务管理体系建设专家 Skill
